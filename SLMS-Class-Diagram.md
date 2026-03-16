@@ -1,1 +1,1 @@
-.
+![alt](https://github.com/califafati/SLMS/blob/main/Class%20diagram.png)
